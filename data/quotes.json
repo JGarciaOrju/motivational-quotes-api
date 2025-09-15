@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "text": "Success is the sum of small efforts, repeated day in and day out.",
+    "author": "Robert Collier",
+    "tags": ["success", "consistency", "discipline", "english"]
+  },
+  {
+    "id": 2,
+    "text": "La disciplina tarde o temprano vencerá a la inteligencia.",
+    "author": "Anónimo",
+    "tags": ["disciplina", "hábitos", "español"]
+  },
+  {
+    "id": 3,
+    "text": "You miss 100% of the shots you don’t take.",
+    "author": "Wayne Gretzky",
+    "tags": ["risk", "action", "english"]
+  },
+  {
+    "id": 4,
+    "text": "El éxito es la suma de pequeños esfuerzos repetidos día tras día.",
+    "author": "Robert Collier",
+    "tags": ["éxito", "consistencia", "hábitos", "español"]
+  }
+]
